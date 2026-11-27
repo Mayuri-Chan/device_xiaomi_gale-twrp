@@ -231,3 +231,6 @@ TW_INCLUDE_FASTBOOTD := true
 # Log
 TWRP_INCLUDE_LOGCAT := true
 TARGET_USES_LOGD := true
+
+# Maintainer
+TW_DEVICE_VERSION := wulan17
