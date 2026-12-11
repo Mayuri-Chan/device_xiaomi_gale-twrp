@@ -107,7 +107,6 @@
 /lib/modules/ufs-mediatek-dbg.ko: /lib/modules/irq-dbg.ko /lib/modules/mrdump.ko /lib/modules/aee_aed.ko
 /lib/modules/iommu_secure.ko:
 /lib/modules/usb_meta.ko: /lib/modules/bootprof.ko
-/lib/modules/zsmalloc.ko:
 /lib/modules/sec-rng.ko:
 /lib/modules/mtk_pd_adapter.ko: /lib/modules/adapter_class.ko /lib/modules/tcpc_class.ko /lib/modules/pd_dbg_info.ko
 /lib/modules/mtk_printk_ctrl.ko:
@@ -153,7 +152,6 @@
 /lib/modules/blocktag.ko: /lib/modules/mrdump.ko
 /lib/modules/mt635x-auxadc.ko:
 /lib/modules/load_track.ko:
-/lib/modules/zram.ko: /lib/modules/zsmalloc.ko
 /lib/modules/mtk_battery_manager.ko:
 /lib/modules/cmdq_helper_inf.ko: /lib/modules/mtk-cmdq-drv-ext.ko /lib/modules/device-apc-common-legacy.ko /lib/modules/mmprofile.ko /lib/modules/irq-dbg.ko /lib/modules/iommu_debug.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/emicen.ko /lib/modules/mtk-smi.ko /lib/modules/mrdump.ko /lib/modules/aee_aed.ko
 /lib/modules/device-apc-mt6768.ko: /lib/modules/device-apc-common-legacy.ko /lib/modules/aee_aed.ko
